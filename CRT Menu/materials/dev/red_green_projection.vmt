@@ -1,0 +1,30 @@
+// Overrides the stock colour-blind material drawn when mat_color_projection != 0.
+"screenspace_general"
+{
+    "$pixshader" "crt_ps20"
+    "$basetexture" "_rt_FullFrameFB1"
+    "$c1_x" "0.06"
+    "$c1_y" "0.35"
+    "$c1_z" "0.25"
+    "$c1_w" "0.35"
+    "$c2_x" "2.0"
+    "$c2_y" "0.25"
+    "$c2_z" "0.015"
+    "$c2_w" "0.025"
+    "$c3_x" "0.05"
+    "$c3_y" "0.52"
+    "$c3_z" "0.06"
+    "$c3_w" "17"
+    "$x360appchooser" "0"
+    "$ignorez" "1"
+    "$copyalpha" "0"
+    "$alpha_blend" "0"
+    "$linearread_basetexture" "1"
+    "$linearwrite" "1"
+    "$c0_x" "0"
+    "Proxies"
+    {
+        "CurrentTime" { "resultVar" "$c0_x" }
+    }
+    "<dx90" { "$no_draw" "1" }
+}

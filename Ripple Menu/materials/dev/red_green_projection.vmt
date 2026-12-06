@@ -1,0 +1,28 @@
+// Overrides the stock colour-blind material drawn when mat_color_projection != 0.
+"screenspace_general"
+{
+    "$pixshader" "ripple_ps20"
+    "$basetexture" "_rt_FullFrameFB1"
+    "$texture1" "console/background01"
+    "$texture2" "console/background01_widescreen"
+    "$linearread_texture1" "1"
+    "$linearread_texture2" "1"
+    "$c1_x" "0.012"
+    "$c1_y" "0.35"
+    "$c1_z" "0.25"
+    "$x360appchooser" "0"
+    "$ignorez" "1"
+    "$copyalpha" "0"
+    "$alpha_blend" "0"
+    "$linearread_basetexture" "1"
+    "$linearwrite" "1"
+    "$c0_x" "0"
+    "$menu_visible" "1.0"
+    "Proxies"
+    {
+        "CurrentTime" { "resultVar" "$c0_x" }
+        "Equals" { "srcVar1" "$menu_visible" "resultVar" "$c2_x" }
+        "PlayerSpeed" { "scale" "0.0" "resultVar" "$c2_x" }
+    }
+    "<dx90" { "$no_draw" "1" }
+}

@@ -1,0 +1,24 @@
+"screenspace_general"
+{
+    "$pixshader" "clouds_ps20"
+    "$basetexture" "clouds/noise"
+    "$x360appchooser" "1"
+    "$ignorez" "1"
+    "$copyalpha" "0"
+    "$alpha_blend" "0"
+    "$linearread_basetexture" "1"
+    "$linearwrite" "1"
+    "$c0_x" "0"
+    "$c0_y" "1.3333333"
+    "$c0_z" "1.0"
+    "$c0_w" "0.0"
+    "$c1_x" "1.1"
+    "$c1_y" "0.2"
+    "$c1_z" "8.0"
+    "$c1_w" "0.5"
+    "Proxies"
+    {
+        "CurrentTime" { "resultVar" "$c0_x" }
+    }
+    "<dx90" { "$no_draw" "1" }
+}

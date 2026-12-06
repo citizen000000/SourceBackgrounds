@@ -1,0 +1,20 @@
+"screenspace_general"
+{
+    "$pixshader" "shaderart_ps20"
+    "$basetexture" "console/background01_widescreen"
+    "$x360appchooser" "1"
+    "$ignorez" "1"
+    "$copyalpha" "0"
+    "$alpha_blend" "0"
+    "$linearread_basetexture" "1"
+    "$linearwrite" "1"
+    "$c0_x" "0"
+    "$c0_y" "1.7777778"
+    "$c0_z" "1.0"
+    "$c0_w" "0.0"
+    "Proxies"
+    {
+        "CurrentTime" { "resultVar" "$c0_x" }
+    }
+    "<dx90" { "$no_draw" "1" }
+}

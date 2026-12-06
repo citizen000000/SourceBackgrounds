@@ -1,0 +1,31 @@
+"screenspace_general"
+{
+    "$pixshader" "fireworks_ps20"
+    "$basetexture" "console/background01_widescreen"
+    "$texture1" "fireworks/glow_basis"
+    "$texture2" "fireworks/events"
+    "$x360appchooser" "1"
+    "$ignorez" "1"
+    "$copyalpha" "0"
+    "$alpha_blend" "0"
+    "$linearread_basetexture" "1"
+    "$linearread_texture1" "1"
+    "$linearread_texture2" "1"
+    "$linearwrite" "1"
+    "$c0_x" "0"
+    "$c0_y" "1.7777778"
+    "$c0_z" "1.0"
+    "$c0_w" "0.0"
+    "$c1_x" "2.0"
+    "$c1_y" "1.5"
+    "$c1_z" "1.0"
+    "$c1_w" "20.0"
+    "$c2_x" "55"
+    "$c2_y" "-4.05655131"
+    "$c2_z" "4.2524645"
+    "Proxies"
+    {
+        "CurrentTime" { "resultVar" "$c0_x" }
+    }
+    "<dx90" { "$no_draw" "1" }
+}

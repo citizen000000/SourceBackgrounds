@@ -1,0 +1,25 @@
+// Wave simulation layer (needs mat_color_projection 1). $c3 must match GameLogo buttons.
+"screenspace_general"
+{
+    "$pixshader" "ripplesim_ps20"
+    "$basetexture" "_rt_FullFrameFB1"
+    "$x360appchooser" "1"
+    "$ignorez" "1"
+    "$copyalpha" "0"
+    "$alpha_blend" "1"
+    "$linearread_basetexture" "1"
+    "$linearwrite" "1"
+    "$c0_x" "0"
+    "$c3_x" "0.05"
+    "$c3_y" "0.52"
+    "$c3_z" "0.06"
+    "$c3_w" "17"
+    "$menu_visible" "1.0"
+    "Proxies"
+    {
+        "CurrentTime" { "resultVar" "$c0_x" }
+        "Equals" { "srcVar1" "$menu_visible" "resultVar" "$c2_x" }
+        "PlayerSpeed" { "scale" "0.0" "resultVar" "$c2_x" }
+    }
+    "<dx90" { "$no_draw" "1" }
+}
